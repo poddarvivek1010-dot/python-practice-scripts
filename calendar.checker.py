@@ -8,6 +8,10 @@ while True:
     break
 
   year = int(val)
+  if year < 1:
+    print("invalid year! please enter a positive year (1 or higher).")
+    continue
+    
   month = int(input("enter month number (1-12): "))
 
   if month < 1 or month > 12:
